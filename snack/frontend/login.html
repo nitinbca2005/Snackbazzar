@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Login — SnackBazaar</title>
+  <link rel="stylesheet" href="register.css">
+  <script defer src="login.js"></script>
+</head>
+<body>
+  <div class="wrap">
+    <div class="left">
+      <div class="arrow" aria-hidden="true"></div>
+      <h2 class="join">Welcome Back</h2>
+      <p class="sub">Login to access your account and orders.</p>
+      <a class="btn-outline" href="index.html">About Us</a>
+    </div>
+
+    <div class="right">
+      <div class="form-shell" role="region" aria-label="Login form">
+        <h1>Login</h1>
+        <form id="loginForm" novalidate>
+          <label><input name="login" type="text" placeholder="Username or Email" required /></label>
+          <label><input name="password" type="password" placeholder="Password" required minlength="6" /></label>
+
+          <div class="actions">
+            <button type="submit" class="btn-primary">Login</button>
+          </div>
+
+          <div id="loginMessage" class="msg" role="status" aria-live="polite"></div>
+
+          <p style="text-align:center;margin-top:8px;">
+            No account? <a href="register.html">Register</a>
+          </p>
+        </form>
+      </div>
+    </div>
+  </div>
+</body>
+</html>
